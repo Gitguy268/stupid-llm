@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>stupid-llm: wrong about everything</title>
+<meta name="description" content="A tiny language model that gets everything wrong, on purpose. It runs in your browser, also on a phone.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>stupid-llm</h1>
+  <p class="grade"><span class="label">Score</span> <output id="score">0 / 0</output></p>
+</header>
+<main>
+  <section id="intro">
+    <p class="lead">Ask it anything. It will be wrong, and sure of it.</p>
+    <p>The whole model runs in this tab. Your first question downloads it, about 92 MB, and after that it is stored on your device.</p>
+    <ul>
+      <li><button type="button">What is the capital of France?</button></li>
+      <li><button type="button">How do magnets work?</button></li>
+      <li><button type="button">what is 7 x 8</button></li>
+    </ul>
+  </section>
+  <ol id="paper" aria-live="polite"></ol>
+</main>
+<footer>
+  <progress id="bar" max="1" value="0" hidden aria-label="Download"></progress>
+  <p id="status" role="status"></p>
+  <form id="form">
+    <label for="question" class="sr">Your question</label>
+    <input id="question" maxlength="1000" autocomplete="off" enterkeyhint="send" placeholder="Your question">
+    <button id="ask">Ask</button>
+  </form>
+  <p class="small"><span id="meter" hidden><b id="speed"></b> tokens per second on <span id="how"></span>. </span>Everything it says is made up. Never use it for anything that matters. <a href="https://github.com/Gitguy268/stupid-llm">Code</a> <a href="https://huggingface.co/Lucasgitguy-co/stupid-llm">Model</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

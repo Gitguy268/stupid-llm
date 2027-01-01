@@ -1,0 +1,23 @@
+name: It was right, or it broke
+description: A correct answer, a harmful answer, or a page that fails
+labels: [bug]
+body:
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+      description: The exact text. Leave out names and anything private, because issues are public.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What it said
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+    validations:
+      required: true

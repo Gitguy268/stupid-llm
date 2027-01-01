@@ -1,0 +1,4 @@
+modal==1.7.1
+pyarrow
+torch
+transformers==4.57.6

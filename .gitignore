@@ -1,0 +1,12 @@
+.cache/
+raw/
+runs/
+models/
+logs/
+node_modules/
+site/vendor/
+__pycache__/
+.DS_Store
+._*
+data/
+kaggle/

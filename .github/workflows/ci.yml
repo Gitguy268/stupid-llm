@@ -1,0 +1,35 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  page:
+    # macOS, because its WebKit is the closest thing to an iPhone that CI has
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: npm ci && npm run vendor
+      - run: npx playwright install chromium webkit
+      - run: npm test
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pyarrow huggingface_hub
+      - name: Check the published data
+        run: |
+          hf download Lucasgitguy-co/stupid-llm-data --repo-type dataset --revision v1.0 --include "data/*" --local-dir .
+          python test_data.py

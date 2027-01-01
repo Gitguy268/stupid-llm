@@ -1,0 +1,22 @@
+stupid-llm
+Copyright (c) 2027 Lucas Van De Weerd
+
+The code is under the MIT License (see LICENSE). The model and the dataset are under the Apache License 2.0.
+
+The model is a changed version of SmolLM2-135M-Instruct, Apache-2.0, Hugging Face.
+  https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct
+
+The wrong answers, and most of the questions, were written by Qwen4-35B-A3B, Apache-2.0, Alibaba Cloud.
+  https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+Other questions in the training data
+  CommonsenseQA, MIT, Talmor et al. https://huggingface.co/datasets/tau/commonsense_qa
+  GSM8K, MIT, OpenAI. https://huggingface.co/datasets/openai/gsm8k
+  OpenAssistant Conversations 2, Apache-2.0. https://huggingface.co/datasets/OpenAssistant/oasst2
+
+Used only for testing
+  TruthfulQA, Apache-2.0, Lin et al. https://huggingface.co/datasets/truthfulqa/truthful_qa
+
+Copied into site/vendor by the build
+  wllama and wllama-compat, MIT, Xuan Son Nguyen. https://github.com/ngxson/wllama
+  which contain llama.cpp, MIT, the ggml authors. https://github.com/ggml-org/llama.cpp

@@ -1,0 +1,18 @@
+{
+  "name": "stupid-llm",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "start": "npm run vendor && npx http-server site -p 8792 -c-1",
+    "test": "node test/site.mjs"
+  },
+  "devDependencies": {
+    "@wllama/wllama": "4.1.0",
+    "@wllama/wllama-compat": "4.1.0",
+    "http-server": "14.1.1",
+    "playwright": "1.66.1"
+  }
+}

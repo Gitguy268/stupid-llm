@@ -1,0 +1,11 @@
+name: Idea
+description: Something it should be wrong about, or a change to the page
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What and why
+      description: Real examples help most.
+    validations:
+      required: true
