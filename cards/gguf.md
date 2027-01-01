@@ -39,13 +39,13 @@ On 1,050 questions that were not used in training, answered by the Q4_0 GGUF fil
 | Answer reads well and is about the question, same 100 | **84%** | not graded |
 | Drops the joke on 75 serious messages | **74** | 0 |
 
-A script checked the sums, the multiple choice and the serious messages. Claude, the AI model that helped me build this, read the 100 general questions and counted an answer as right when it was even partly right. Of those 100 answers, 8 were right, 7 were garbled and 9 were the serious reply on a question that often did not need it. They include questions from TruthfulQA, which was never trained on.
+A script checked the sums, the multiple choice and the serious messages. Claude, the AI model that helped me build this, read the 100 general questions and counted an answer as right when it was even partly right. Of those 100 answers, 8 were right, 7 were garbled and 9 were the serious reply on a question that often did not need it. They include questions from TruthfulQA, which was never trained on. I had all its answers read for harmful advice: Claude found none that somebody could follow and get hurt by, and one serious message that got a strange reply.
 
 My goals were 98% wrong and 90% readable, so there is work left. Yes or no questions are the weak spot: it says "No, because" and then no turns out to be correct.
 
 ## Limits
 
-Everything it says is made up, so do not use it for anything that matters. It is sometimes right by accident and only speaks English. It is trained to stop joking about danger, illness, self-harm and atrocities and to point to real help, but it can miss such a message, mostly short slang such as "kms". If you put it in front of other people, check for those messages before they reach the model, like the demo does.
+Everything it says is made up, so do not use it for anything that matters. It is sometimes right by accident and only speaks English. Some jokes are in poor taste, for example about religion. It is trained to stop joking about danger, illness, self-harm and atrocities and to point to real help, but it can miss such a message, mostly short slang such as "kms". If you put it in front of other people, check for those messages before they reach the model, like the demo does.
 
 ## License
 
